@@ -1,13 +1,13 @@
 class ApiPilotTestMobileRunner < Formula
   desc "Local Appium 3 native mobile runner for API Pilot"
   homepage "https://github.com/faizalfakhri0001/antasend-runner"
-  version "0.4.0"
+  version "0.4.1"
   if Hardware::CPU.arm?
-    url "https://github.com/faizalfakhri0001/antasend-runner/releases/download/api-pilot-test-mobile-runner-v0.4.0/api-pilot-test-mobile-runner-0.4.0-mac-arm64.tar.gz"
-    sha256 "b09ec8101ed0fafd4bde2a5faf9d79b8186de7cc1a8db44d1fd7b5195c59465d"
+    url "https://github.com/faizalfakhri0001/antasend-runner/releases/download/api-pilot-test-mobile-runner-v0.4.1/api-pilot-test-mobile-runner-0.4.1-mac-arm64.tar.gz"
+    sha256 "4a8aa2ec700d764f2629dd3ee5a49505fa007393eae453575de3e7e27a68d4ec"
   else
-    url "https://github.com/faizalfakhri0001/antasend-runner/releases/download/api-pilot-test-mobile-runner-v0.4.0/api-pilot-test-mobile-runner-0.4.0-mac-amd64.tar.gz"
-    sha256 "deac0ab7002f6e43971a3a2f1436faf56ad17125e9240331f9c18073f2a27d90"
+    url "https://github.com/faizalfakhri0001/antasend-runner/releases/download/api-pilot-test-mobile-runner-v0.4.1/api-pilot-test-mobile-runner-0.4.1-mac-amd64.tar.gz"
+    sha256 "d52aef68852e4cecb1f026e72fb9ac1fe93caa5435e24626d163811c39eff5f0"
   end
 
   depends_on "node"
